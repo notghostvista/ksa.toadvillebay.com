@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الرئيسية - جمهورية ToadVille Bay (المملكة العربية السعودية)</title>
+  <meta content="الرئيسية - جمهورية ToadVille Bay (المملكة العربية السعودية)" property="og:title" />
+  <meta content="ابحث عن البرامج والخدمات والمعلومات للسكان والقادمين الجدد إلى ToadVille Bay." property="og:description" />
+  <meta content="https://toadvillebay.com/" property="og:url" />
+  <meta content="https://toadvillebay.com/Images and Videos/ToadVilleCOA.png" property="og:image" />
+  <meta content="#0066CC" data-react-helmet="true" name="theme-color" />
+  <link rel="icon" type="image/png" href="./Images and Videos/ToadVilleCOA.png" />
+  <link rel="apple-touch-icon" href="./Images and Videos/ToadVilleCOA.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    /* Page-scoped background (English/en.html only) */
+    .sun-bg {
+      position: relative;
+      min-height: 100vh;
+    }
+    .sun-bg::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: url('./Images and Videos/ToadVilleCOA.png') center/700px no-repeat;
+      opacity: 0.10; /* subtle watermark */
+      pointer-events: none;
+      z-index: 0;
+    }
+    /* Ensure content renders above the decorative background */
+    .sun-bg .site-header,
+    .sun-bg .hero,
+    .sun-bg .page-content,
+    .sun-bg .site-footer { position: relative; z-index: 1; }
+  </style>
+</head>
+<body class="sun-bg">
+  <!-- الرأس العام -->
+  <header class="site-header" role="banner">
+    <div class="site-header__top">
+      <a class="site-brand" href="/index.html">
+        <img src="./Images and Videos/flag.png" alt="ToadVille Bay" class="brand-mark" />
+        <span class="brand-text">ToadVille Bay</span>
+      </a>
+      <div class="site-utils">
+        <form class="site-search" role="search" aria-label="البحث على الموقع" onsubmit="handleSearch(event)">
+          <label for="q" class="sr-only">البحث</label>
+          <input id="q" name="q" type="search" placeholder="البحث في ToadVille Bay" />
+          <button type="submit">البحث</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- بنر الترحيب -->
+  <section class="hero" aria-label="الترحيب">
+    <div class="hero__content">
+      <h1>أهلا وسهلا بـ <i>جمهورية ToadVille Bay</i></h1>
+      <p>ابحث عن البرامج والخدمات والمعلومات.</p>
+      <a class="btn-primary" href="#services">استعرض الخدمات</a>
+    </div>
+  </section>
+
+  <!-- شبكة المواضيع / الخدمات -->
+  <main class="page-content">
+    <section id="programs" class="most-requested" aria-labelledby="mr-title">
+      <h2 id="mr-title">الأكثر طلباً</h2>
+      <ul class="link-list">
+        <li><a href="./TBExit27.html">TBExit27</a></li>
+        <li><a href="./About/piracy.html">مكافحة القرصنة</a></li>
+        <li><a href="./operations.html">العمليات</a></li>
+        <li><a href="./About/steam-version-eos.html">معلومات حول دعم Windows Vista إلى 8.0</a></li>
+        <li><a href="./prime-minister.html">رئيس الوزراء</a></li>
+        <li><a href="./provincial-flag-reform.html">تحديثات العلم الإقليمي</a></li>
+      </ul>
+    </section>
+
+    <section id="services" class="card-grid" aria-labelledby="services-title">
+      <h2 id="services-title">الخدمات والمعلومات</h2>
+      <div class="grid">
+        <a class="card" href="Immigration/immigration.html" aria-label="خدمات الهجرة">
+          <h3>الهجرة</h3>
+          <p>التأشيرات والتصاريح ورعاية الأسرة وموارد التوطين.</p>
+        </a>
+        <a class="card" href="Provinces/provinces.html" aria-label="المحافظات">
+          <h3>المحافظات</h3>
+          <p>معلومات حول كل محافظة وخصائصها الفريدة.</p>
+        </a>
+        <a class="card" href="Cities/cities.html" aria-label="المدن">
+          <h3>المدن</h3>
+          <p>معلومات حول كل مدينة وخصائصها الفريدة.</p>
+        </a>
+        <a class="card" href="Guides/guides" aria-label="الأدلة والنصائح">
+          <h3>الأدلة والنصائح</h3>
+          <p>تعلم كيفية اللعب في لعبة فيديو ToadVille Bay.</p>
+        </a>
+        <a class="card" href="Citizenship/citizenship.html" aria-label="خدمات المواطنة">
+          <h3>المواطنة</h3>
+          <p>طلبات المواطنة والامتحانات والحفل وإثبات الحالة.</p>
+        </a>
+        <a class="card" href="Culture and History/cultureandhistory.html" aria-label="الثقافة والتاريخ">
+          <h3>الثقافة والتاريخ</h3>
+          <p>اكتشف ما يشكل ToadVille Bay.</p>
+        </a>
+        <a class="card" href="Government/government.html" aria-label="برامج المجتمع">
+          <h3>الحكومة</h3>
+          <p>تعرف على حكومة ToadVille Bay ومن يعمل فيها.</p>
+        </a>
+        <a class="card" href="Environment/environment.html" aria-label="البيئة">
+          <h3>البيئة</h3>
+          <p>الحفاظ على البيئة والحدائق وحماية الساحل.</p>
+        </a>
+        <a class="card" href="Transportation/transportation.html" aria-label="النقل">
+          <h3>النقل</h3>
+          <p>المسارات والنقل والسفر النشط.</p>
+        </a>
+        <a class="card" href="Law/laws.html" aria-label="القوانين">
+          <h3>القوانين</h3>
+          <p>استشر قوانين ToadVille Bay والتشريعات والدستور.</p>
+        </a>
+        <a class="card" href="Wellness/wellness.html" aria-label="الصحة والعافية">
+          <h3>الصحة والعافية</h3>
+          <p>موارد الصحة وفرص الترفيه.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="news" class="news" aria-labelledby="news-title">
+      <h2 id="news-title">الأخبار</h2>
+      <article class="news-item">
+        <h3><a href="#">الإعلانات</a></h3>
+        <p class="meta">سبتمبر 2025 · ToadVille Bay</p>
+        <p>تتضمن المرحلة 2 إضاءة جديدة ومقاعد وعلامات محسنة.</p>
+      </article>
+      <article class="news-item">
+        <h3><a href="#">تنظيف المجتمع في الخريف - يتم البحث عن متطوعين</a></h3>
+        <p class="meta">سبتمبر 2025 · ToadVille Bay</p>
+        <p>انضموا إلينا للحفاظ على ساحلنا نظيفاً ومرحباً.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- التذييل العام -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="footer-brand-img" src="./Images and Videos/flag.png" alt="ToadVille Bay" />
+      </div>
+      <div class="footer-links-columns">
+        <div>
+          <h4>حول</h4>
+          <ul>
+            <li><a href="#">مجتمعنا</a></li>
+            <li><a href="#">الأقسام</a></li>
+            <li><a href="#">الوظائف</a></li>
+            <li><a href="#">اتصل بنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>الموارد</h4>
+          <ul>
+            <li><a href="#">البرامج والخدمات</a></li>
+            <li><a href="#">التصاريح والترخيص</a></li>
+            <li><a href="#">إمكانية الوصول</a></li>
+            <li><a href="#">خريطة الموقع</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>قانوني</h4>
+          <ul>
+            <li><a href="./Legal/termsofservice.html">شروط الاستخدام</a></li>
+            <li><a href="./Legal/privacy.html">الخصوصية</a></li>
+            <li><a href="./Legal/communityguidelines.html">إرشادات المجتمع</a></li>
+            <li><a href="#">ملفات تعريف الارتباط</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-brand" style="grid-column: 1 / -1; text-align:center;">
+          <span class="site-footer-text">© ToadVille Bay KSA 2019-2026</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./scripts/site-search.js"></script>
+</body>
+</html>
